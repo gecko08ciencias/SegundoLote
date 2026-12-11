@@ -33,7 +33,8 @@ El codigo tiene un ciclo usando dos referencias que avanzan a distinta velocidad
 168. Excell Sheet Column Title
 El codigo usa un StringBuilder llamado resultado. Mientras columnNumber > 0, primero le resta 1 para ajustar al sistema de base 26 donde las letras van de 1 a 26 en lugar de 0 a 25, luego saca el residuo de dividir entre 26 con columnNumber % 26 y lo convierte a letra sumándolo a 'A' con (char) ('A' + ...), agregando esa letra al StringBuilder. Después divide columnNumber /= 26 para seguir con el siguiente dígito. Al final invierte el StringBuilder con reverse() porque las letras se fueron agregando de derecha a izquierda, y lo devuelve como string.
 
-
+Clases externas que utilize
+ArraysList. Consiste en un arreglo dinámico que crece automáticamente cuando agregas elementos.  La use porque necesitaba una lista a la que le puedas ir agregando elementos sin saber de antemano cuántos van a ser y necesitaba acceder a los indices.
 
 
 
