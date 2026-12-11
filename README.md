@@ -1,4 +1,6 @@
 # SegundoLote
+# Nombre:Jasso Jiménez Sergio Itan
+# Numero de cuenta: 324316348.
 Segundo Lote de ejercicios
 
 70. climbing stairs
